@@ -1,5 +1,5 @@
 param location string = 'westus3'
-param storageName string = 'ga-storage'
+param storageName string = 'xyzwstorage'
 
 
 resource storageAccount 'Microsoft.Storage/storageAccounts@2026-09-01' = {
