@@ -3,13 +3,13 @@
 param location string = 'westus3'
 
 @description('Prefix used for resource naming')
-param namePrefix string = 'paulons'
+param namePrefix string = 'itoxs'
 
 @description('Existing App Service Plan resource ID')
 param appPlanId string
 
 @description('Docker Hub image name')
-param dockerImageName string = 'nginx'
+param dockerImageName string = 'ubuntu/nginx'
 
 @description('Docker image tag')
 param dockerImageTag string = 'latest'
